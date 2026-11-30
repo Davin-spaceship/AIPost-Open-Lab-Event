@@ -52,7 +52,7 @@ window.OPENLAB = {
     {"name":"效率職人","category":"community","role":"社群夥伴","description":"","logo":"logos/efficiency-worker.png","url":"https://portaly.cc/efficiencyperson","published":true,"display":"avatar","label":"效率職人"},
     {"name":"Coco｜全遠距工作的行銷人","category":"community","role":"社群夥伴","description":"","logo":"logos/coco-career.jpg","url":"https://www.facebook.com/coco.career","published":true,"display":"avatar","label":"Coco｜行銷人"},
     {"name":"Mitty Huang（Mitty Nomad）","category":"community","role":"社群夥伴","description":"","logo":"logos/mitty-nomad-mail-20261126.jpg","url":"https://mittynomad.com/media-kit/","published":true,"display":"avatar","label":"Mitty Nomad"},
-    {"name":"白家德","category":"community","role":"社群夥伴","description":"","logo":"logos/bai-jiade.jpg","url":"https://www.facebook.com/donniepai","published":true,"display":"avatar","label":"白家德"},
+    {"name":"白家德｜NextFrame","category":"community","role":"社群夥伴","description":"","logo":"logos/bai-jiade.jpg","url":"https://www.facebook.com/donniepai","published":true,"display":"avatar","label":"白家德｜NextFrame"},
     {"name":"萊丘 Laichu","category":"community","role":"社群夥伴","description":"","logo":"logos/laichu.jpg","url":"https://www.youtube.com/@LaichuTV","published":true,"display":"avatar","label":"萊丘 Laichu"},
     {"name":"季祥 Simon","category":"community","role":"社群夥伴","description":"","logo":"logos/simon-chi.svg","url":"https://simon-chi.com/","published":true,"display":"avatar","label":"季祥 Simon"},
     {"name":"錢端工程師JW","category":"community","role":"社群夥伴","description":"","logo":"logos/richfront-jw.jpg","url":"https://portaly.cc/richfront.jw","published":true,"display":"avatar","label":"錢端工程師 JW"},
@@ -76,7 +76,12 @@ window.OPENLAB = {
     {"name":"AI方舟計畫","category":"community","role":"社群夥伴","logo":"logos/ai-ark-20261128.png","url":"https://projectark.tw","published":true,"display":"logo","label":"AI方舟計畫","description":""},
     {"name":"知識倉鼠","category":"community","role":"社群夥伴","logo":"logos/knowledge-hamster-20261128.png","url":"https://circleghost.substack.com/about","published":true,"display":"logo","label":"知識倉鼠","description":""},
     {"name":"Yuni","category":"community","role":"社群夥伴","logo":"logos/yuni-20261128.png","url":"https://portaly.cc/remotelyyuni","published":true,"display":"avatar","label":"Yuni","description":""},
-    {"name":"奕鈞老師的數位備課室","category":"community","role":"社群夥伴","description":"","logo":"logos/ijun-ai-20261128.png","url":"https://ijun-ai.com","published":true,"display":"logo","label":"奕鈞老師的數位備課室"}
+    {"name":"奕鈞老師的數位備課室","category":"community","role":"社群夥伴","description":"","logo":"logos/ijun-ai-20261128.png","url":"https://ijun-ai.com","published":true,"display":"logo","label":"奕鈞老師的數位備課室"},
+    {"name":"Coach Ada｜百萬PM養成所","category":"community","role":"社群夥伴","description":"","logo":"logos/coach-ada-20261130.png","url":"https://www.instagram.com/pmcareerlife/","published":true,"display":"logo","label":"Coach Ada｜百萬PM養成所"},
+    {"name":"innoAI","category":"community","role":"社群夥伴","description":"","logo":"logos/innoai-20261130.png","url":"https://innoai.tw/","published":true,"display":"logo","label":"innoAI"},
+    {"name":"No I Kent","category":"community","role":"社群夥伴","description":"","logo":"logos/no-i-kent-20261130.png","url":"https://www.instagram.com/no_i_kent/","published":true,"display":"avatar","label":"No I Kent"},
+    {"name":"菇Morning","category":"community","role":"社群夥伴","description":"","logo":"logos/gu-morning-20261130.png","url":"https://www.instagram.com/mushroom_morning_/","published":true,"display":"avatar","label":"菇Morning"},
+    {"name":"nuva","category":"community","role":"社群夥伴","description":"","logo":"logos/nuva-20261130.png","url":"","published":true,"display":"logo","label":"nuva"}
   ],
   speakers:[],
   challenges:[
