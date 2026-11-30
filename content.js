@@ -39,6 +39,7 @@ window.OPENLAB = {
     {name:'The AI Collective',category:'community',role:'社群夥伴',description:'',logo:'logos/the-ai-collective.png',url:'',published:true},
     {"name":"Fisher Studio","category":"community","role":"社群夥伴","description":"","logo":"logos/fisher-studio-20261128.png","url":"https://portaly.cc/fishersun","published":true,"display":"avatar","label":"Fisher Studio"},
     {"name":"許勝雄","category":"community","role":"社群夥伴","description":"","logo":"logos/hsu-sheng-hsiung-20261128.jpg","url":"","published":true,"display":"avatar","label":"許勝雄"},
+    {"name":"nuva","category":"community","role":"社群夥伴","description":"","logo":"logos/nuva-20261130.png","url":"","published":true,"display":"logo","label":"nuva"},
     {name:'Unicorns Club 獨角獸俱樂部',category:'community',role:'社群夥伴',description:'',logo:'logos/unicorns-club.webp',url:'https://unicornsclub.xyz/',published:true},
     {name:'夢想智賦',category:'community',role:'社群夥伴',description:'',logo:'logos/dreamrich.png',url:'https://dreamrich.com.tw/',published:true},
     {"name":"陳志信 AI動畫導演","category":"community","role":"社群夥伴","description":"","logo":"logos/chen-chih-hsin-20261127.png","url":"https://www.facebook.com/tainan.coffeetime","published":true,"display":"avatar","label":"陳志信 AI動畫導演"},
@@ -80,8 +81,7 @@ window.OPENLAB = {
     {"name":"Coach Ada｜百萬PM養成所","category":"community","role":"社群夥伴","description":"","logo":"logos/coach-ada-20261130.png","url":"https://www.instagram.com/pmcareerlife/","published":true,"display":"logo","label":"Coach Ada｜百萬PM養成所"},
     {"name":"innoAI","category":"community","role":"社群夥伴","description":"","logo":"logos/innoai-20261130.png","url":"https://innoai.tw/","published":true,"display":"logo","label":"innoAI"},
     {"name":"No I Kent","category":"community","role":"社群夥伴","description":"","logo":"logos/no-i-kent-20261130.png","url":"https://www.instagram.com/no_i_kent/","published":true,"display":"avatar","label":"No I Kent"},
-    {"name":"菇Morning","category":"community","role":"社群夥伴","description":"","logo":"logos/gu-morning-20261130.png","url":"https://www.instagram.com/mushroom_morning_/","published":true,"display":"avatar","label":"菇Morning"},
-    {"name":"nuva","category":"community","role":"社群夥伴","description":"","logo":"logos/nuva-20261130.png","url":"","published":true,"display":"logo","label":"nuva"}
+    {"name":"菇Morning","category":"community","role":"社群夥伴","description":"","logo":"logos/gu-morning-20261130.png","url":"https://www.instagram.com/mushroom_morning_/","published":true,"display":"avatar","label":"菇Morning"}
   ],
   speakers:[],
   challenges:[
