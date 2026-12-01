@@ -73,7 +73,7 @@ window.OPENLAB = {
     {"name":"快來報價 Qlite","category":"community","role":"社群夥伴","url":"https://pxperf.cc/","published":true,"description":"","logo":"logos/philo-pixel-perfect-20261127.png","display":"logo","label":"快來報價 Qlite"},
     {"name":"魏得恩｜M1RAGE Lab","category":"community","role":"社群夥伴","url":"https://wilburwei-cyberai.github.io/wilbur-wei-website","published":true,"description":"","logo":"logos/philo-mirage-lab-20261127.png","display":"avatar","label":"魏得恩｜M1RAGE Lab"},
     {"name":"海豚 AI 學院","category":"community","role":"社群夥伴","url":"https://www.instagram.com/yung.0204/","published":true,"description":"","logo":"logos/philo-dolphin-ai-20261128.png","display":"logo","label":"海豚 AI 學院"},
-    {"name":"楊嚴昇（拾級）","category":"community","role":"社群夥伴","url":"https://yangyensheng.com/","published":true,"description":"","logo":"","display":"text","label":"楊嚴昇（拾級）"},
+    {"name":"楊嚴昇（拾級）","category":"community","role":"社群夥伴","url":"https://yangyensheng.com/","published":true,"description":"","logo":"logos/philo-yang-yensheng-20261201.png","display":"avatar","label":"楊嚴昇（拾級）"},
     {"name":"AI方舟計畫","category":"community","role":"社群夥伴","logo":"logos/ai-ark-20261128.png","url":"https://projectark.tw","published":true,"display":"logo","label":"AI方舟計畫","description":""},
     {"name":"知識倉鼠","category":"community","role":"社群夥伴","logo":"logos/knowledge-hamster-20261128.png","url":"https://circleghost.substack.com/about","published":true,"display":"logo","label":"知識倉鼠","description":""},
     {"name":"Yuni","category":"community","role":"社群夥伴","logo":"logos/yuni-20261128.png","url":"https://portaly.cc/remotelyyuni","published":true,"display":"avatar","label":"Yuni","description":""},
