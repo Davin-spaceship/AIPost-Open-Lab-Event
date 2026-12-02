@@ -7,8 +7,7 @@
  const enteredFromResults = location.hash === '#finals';
  let jumpToResults = false;
 
- const copy = results.cloneNode(true);
- copy.removeAttribute('id');
+ const copy = results.content.cloneNode(true);
  copy.querySelectorAll('[id]').forEach(element => element.removeAttribute('id'));
  copy.querySelectorAll('[aria-labelledby]').forEach(element => element.removeAttribute('aria-labelledby'));
  document.getElementById('finals-dialog-content').append(copy);
@@ -20,9 +19,7 @@
   event.preventDefault();
   jumpToResults = true;
   dialog.close();
-  history.replaceState(null, '', '#finals');
-  results.focus({preventScroll: true});
-  results.scrollIntoView();
+  challengeFrame?.contentWindow?.postMessage({type:'openlab-show-finals'}, 'https://openlab-ai-build-challenge.davincwc.workers.dev');
  });
  dialog.addEventListener('click', event => {
   if (event.target !== dialog) return;
