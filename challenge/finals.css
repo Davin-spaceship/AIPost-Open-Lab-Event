@@ -6,7 +6,7 @@
 .finals-kicker{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--finals-line);padding-bottom:12px;font-size:.82rem;font-weight:700}
 .finals-kicker span,.finals-pitch,.finals-heading span{font-family:ui-monospace,monospace;letter-spacing:.06em}
 .finals-title{margin-top:18px;line-height:1.12}.finals-title strong{display:block;color:var(--finals-lime);font-size:clamp(37px,6vw,72px);letter-spacing:-.055em;font-weight:900}
-.finals-title p{font-size:clamp(20px,4vw,45px);font-weight:800}.finals-title h1{margin-top:8px;font-size:clamp(38px,5.5vw,65px);letter-spacing:-.05em;font-weight:900}
+.finals-title p{font-size:clamp(20px,4vw,45px);font-weight:800}.finals .finals-main-title{margin-top:8px;font-size:clamp(38px,5.5vw,65px);letter-spacing:-.05em;font-weight:900}
 .finals .finals-pitch{margin-top:10px;color:var(--finals-violet);font-weight:800}.finals .finals-lead{margin-top:10px;font-weight:750}
 .finals-orbit{position:absolute;z-index:-1;right:clamp(32px,10vw,112px);top:30%;width:clamp(140px,24vw,260px);height:clamp(140px,24vw,260px);display:grid;place-items:center}
 .finals-orbit i{position:absolute;width:100%;height:48%;border:1.5px solid var(--finals-violet);border-radius:50%;transform:rotate(42deg)}.finals-orbit i+i{transform:rotate(-42deg)}.finals-orbit b{width:34%;aspect-ratio:1;border-radius:50%;background:var(--finals-lime)}
@@ -20,3 +20,15 @@
 @media(max-width:550px){.finals-orbit{width:112px;height:112px;right:17px;top:31%;opacity:.26}.finals-awards dl{grid-template-columns:1fr}.finals-awards dl div{grid-template-columns:minmax(110px,auto) 1fr;gap:9px;border-top:0;border-left:2px solid var(--finals-lime);align-items:center;padding:9px 11px}.finals-roster ul{grid-template-columns:1fr}}
 
 .finals-footer>div{display:flex;gap:8px 18px;flex-wrap:wrap}.finals-footer a:focus-visible{outline:2px solid #d0f547;outline-offset:3px}
+
+/* Dialog and footer share the same announcement markup. */
+.finals-entry{max-width:1140px;margin:auto;padding-inline:5vw}
+.finals-entry button,.finals-dialog-controls button{appearance:none;border:1px solid #526044;background:#252a1f;color:#d0f547;padding:8px 12px;font:700 14px/1.4 system-ui,sans-serif;cursor:pointer}
+.finals-entry button:hover,.finals-dialog-controls button:hover{background:#343d28}
+.finals-entry button:focus-visible,.finals-dialog-controls :is(button,a):focus-visible{outline:2px solid #d0f547;outline-offset:3px}
+.finals-dialog{box-sizing:border-box;width:min(940px,calc(100% - 24px));max-height:calc(100dvh - 24px);padding:0;overflow:auto;overscroll-behavior:contain;border:1px solid #526044;background:#191b18;color:#f1efe8;font:16px/1.6 system-ui,sans-serif}
+.finals-dialog::backdrop{background:#080a08c9}
+.finals-dialog-controls{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 16px;background:#191b18;border-bottom:1px solid #526044;font-size:14px}
+.finals-dialog-controls form{margin:0}
+.finals-dialog .finals{margin:0}
+html:has(.finals-dialog[open]){overflow:hidden;scrollbar-gutter:stable}
