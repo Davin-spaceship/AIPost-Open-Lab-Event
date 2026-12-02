@@ -1,0 +1,10 @@
+/* Clickable finals announcement */
+.finals-ticker{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:20px;padding:0 max(20px,5vw);background:#191b18;border-block:1px solid #46522b;color:#d0f547;text-decoration:none;min-height:51px;font:700 14px/1.5 system-ui,sans-serif}
+.finals-ticker-label{color:#c3a4f4;font:700 12px/1.5 monospace;letter-spacing:.08em}
+.finals-ticker-window{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 12px,#000 calc(100% - 12px),transparent)}
+.finals-ticker-screenreader{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.finals-ticker-track,.finals-ticker-track>span{display:flex;width:max-content}.finals-ticker-track{animation:finals-ticker-slide 27s linear infinite}.finals-ticker-track>span>span{white-space:nowrap;padding-inline:24px;border-inline-end:1px solid #657444}
+.finals-ticker-link{font-size:13px;white-space:nowrap}.finals-ticker:is(:hover,:focus-visible) .finals-ticker-track{animation-play-state:paused}.finals-ticker:is(:hover,:focus-visible) .finals-ticker-link{text-decoration:underline}
+@keyframes finals-ticker-slide{to{transform:translateX(-50%)}}
+@media(max-width:620px){.finals-ticker{gap:7px;padding-inline:12px;min-height:46px}.finals-ticker-label{display:none}.finals-ticker{grid-template-columns:minmax(0,1fr) auto}}
+@media(prefers-reduced-motion:reduce){.finals-ticker-track{display:none}.finals-ticker-window{mask-image:none}.finals-ticker-screenreader{position:static;width:auto;height:auto;clip-path:none;white-space:normal}}
