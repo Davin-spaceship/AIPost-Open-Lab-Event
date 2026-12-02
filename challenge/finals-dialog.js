@@ -1,8 +1,8 @@
 (() => {
  const dialog = document.getElementById('finals-dialog');
- const trigger = document.getElementById('open-finals');
+ const challengeFrame = document.getElementById('challenge-frame');
  const results = document.getElementById('finals');
- if (!dialog || !trigger || !results || typeof dialog.showModal !== 'function') return;
+ if (!dialog || !results || typeof dialog.showModal !== 'function') return;
 
  const enteredFromResults = location.hash === '#finals';
  let jumpToResults = false;
@@ -16,8 +16,6 @@
  const open = () => {
   if (!dialog.open) dialog.showModal();
  };
- trigger.hidden = false;
- trigger.addEventListener('click', open);
  document.getElementById('jump-to-finalists').addEventListener('click', event => {
   event.preventDefault();
   jumpToResults = true;
@@ -38,7 +36,7 @@
    jumpToResults = false;
    return;
   }
-  trigger.focus({preventScroll: true});
+  challengeFrame?.focus({preventScroll: true});
  });
  if (enteredFromResults) {
   history.replaceState(null, '', location.pathname + location.search);
@@ -52,7 +50,7 @@
     sessionStorage.setItem(key, '1');
    }
   } catch {
-   // The visible trigger remains available when session storage is unavailable.
+   // The header link still opens results when session storage is unavailable.
   }
  }
 })();
