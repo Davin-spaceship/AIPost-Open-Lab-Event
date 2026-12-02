@@ -1,20 +1,22 @@
 /* Finals visual system, adapted from the OPEN LAB announcement artwork. */
-.finals{--finals-ink:#191b18;--finals-paper:#f1efe8;--finals-lime:#d0f547;--finals-violet:#c3a4f4;--finals-line:#485036;max-width:1140px;margin:16px auto 64px;border:1px solid var(--finals-line);background:var(--finals-ink);color:var(--finals-paper);font:16px/1.6 system-ui,sans-serif}
-.finals :is(h1,h2,p,dl,dd,ul){margin:0}.finals-content{padding-inline:clamp(20px,5vw,60px)}
-.finals-hero{background-image:linear-gradient(#ffffff0c 1px,transparent 1px),linear-gradient(90deg,#ffffff0c 1px,transparent 1px);background-size:46px 46px}
-.finals-hero-content{position:relative;padding-block:22px 32px;isolation:isolate}
+.finals{--finals-ink:#191b18;--finals-paper:#f1efe8;--finals-lime:#d0f547;--finals-violet:#c3a4f4;--finals-line:#485036;margin:0 0 40px;background:var(--finals-ink);color:var(--finals-paper);font:16px/1.6 system-ui,sans-serif}
+.finals :is(h1,h2,p,dl,dd,ul){margin:0}.finals-content{box-sizing:border-box;max-width:1140px;margin-inline:auto;padding-inline:clamp(20px,5vw,60px)}
+.finals-hero{border-block:1px solid var(--finals-line);background-image:linear-gradient(#ffffff0c 1px,transparent 1px),linear-gradient(90deg,#ffffff0c 1px,transparent 1px);background-size:46px 46px}
+.finals-hero-content{position:relative;padding-block:15px 24px;isolation:isolate}
 .finals-kicker{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--finals-line);padding-bottom:12px;font-size:.82rem;font-weight:700}
 .finals-kicker span,.finals-pitch,.finals-heading span{font-family:ui-monospace,monospace;letter-spacing:.06em}
-.finals-title{margin-top:26px;line-height:1.12}.finals-title strong{display:block;color:var(--finals-lime);font-size:clamp(39px,8vw,89px);letter-spacing:-.055em;font-weight:900}
-.finals-title p{font-size:clamp(20px,4vw,45px);font-weight:800}.finals-title h1{margin-top:8px;font-size:clamp(40px,7vw,78px);letter-spacing:-.05em;font-weight:900}
+.finals-title{margin-top:18px;line-height:1.12}.finals-title strong{display:block;color:var(--finals-lime);font-size:clamp(37px,6vw,72px);letter-spacing:-.055em;font-weight:900}
+.finals-title p{font-size:clamp(20px,4vw,45px);font-weight:800}.finals-title h1{margin-top:8px;font-size:clamp(38px,5.5vw,65px);letter-spacing:-.05em;font-weight:900}
 .finals .finals-pitch{margin-top:10px;color:var(--finals-violet);font-weight:800}.finals .finals-lead{margin-top:10px;font-weight:750}
 .finals-orbit{position:absolute;z-index:-1;right:clamp(32px,10vw,112px);top:30%;width:clamp(140px,24vw,260px);height:clamp(140px,24vw,260px);display:grid;place-items:center}
 .finals-orbit i{position:absolute;width:100%;height:48%;border:1.5px solid var(--finals-violet);border-radius:50%;transform:rotate(42deg)}.finals-orbit i+i{transform:rotate(-42deg)}.finals-orbit b{width:34%;aspect-ratio:1;border-radius:50%;background:var(--finals-lime)}
-.finals .finals-date{background:var(--finals-lime);color:var(--finals-ink);padding:12px clamp(20px,5vw,60px);font-weight:800}
-.finals-results{padding-block:28px 20px}.finals h2{font-size:clamp(22px,3.6vw,34px);line-height:1.25;letter-spacing:-.035em}
+.finals .finals-date{margin-top:14px;color:var(--finals-paper);font-size:.95rem}.finals-date strong{color:var(--finals-lime);margin-inline-end:6px}
+.finals-results{padding-block:24px 20px}.finals h2{font-size:clamp(22px,3.6vw,34px);line-height:1.25;letter-spacing:-.035em}
 .finals-awards dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}.finals-awards dl div{display:grid;align-content:start;gap:6px;border-top:2px solid var(--finals-lime);background:#272b22;padding:14px}.finals-awards dt{color:var(--finals-lime);font-size:.88rem;font-weight:750}.finals-awards dd{font-size:clamp(16px,2.3vw,22px);font-weight:800}
 .finals-roster{margin-top:34px}.finals-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}.finals-heading span{padding:4px 8px;background:#2b2636;color:var(--finals-violet);font-size:.76rem;font-weight:750}
 .finals-roster ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;list-style:none;padding:0;margin-top:12px}.finals-roster li{padding:9px 0;border-top:1px solid var(--finals-line);font-weight:650}
 .finals .finals-note{margin-top:12px;color:#c3c5b7;font-size:.9rem}.finals-footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:22px;padding-top:12px;border-top:1px solid var(--finals-line);font-size:.9rem}
-@media(max-width:730px){.finals{margin-inline:12px}.finals-orbit{opacity:.43;right:25px;top:26%}}
+@media(max-width:730px){.finals-orbit{opacity:.43;right:25px;top:26%}}
 @media(max-width:550px){.finals-orbit{width:112px;height:112px;right:17px;top:31%;opacity:.26}.finals-awards dl{grid-template-columns:1fr}.finals-awards dl div{grid-template-columns:minmax(110px,auto) 1fr;gap:9px;border-top:0;border-left:2px solid var(--finals-lime);align-items:center;padding:9px 11px}.finals-roster ul{grid-template-columns:1fr}}
+
+.finals-footer>div{display:flex;gap:8px 18px;flex-wrap:wrap}.finals-footer a:focus-visible{outline:2px solid #d0f547;outline-offset:3px}
