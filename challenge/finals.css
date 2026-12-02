@@ -22,13 +22,25 @@
 .finals-footer>div{display:flex;gap:8px 18px;flex-wrap:wrap}.finals-footer a:focus-visible{outline:2px solid #d0f547;outline-offset:3px}
 
 /* Dialog and footer share the same announcement markup. */
-.finals-entry{max-width:1140px;margin:auto;padding-inline:5vw}
-.finals-entry button,.finals-dialog-controls button{appearance:none;border:1px solid #526044;background:#252a1f;color:#d0f547;padding:8px 12px;font:700 14px/1.4 system-ui,sans-serif;cursor:pointer}
-.finals-entry button:hover,.finals-dialog-controls button:hover{background:#343d28}
-.finals-entry button:focus-visible,.finals-dialog-controls :is(button,a):focus-visible{outline:2px solid #d0f547;outline-offset:3px}
-.finals-dialog{box-sizing:border-box;width:min(940px,calc(100% - 24px));max-height:calc(100dvh - 24px);padding:0;overflow:auto;overscroll-behavior:contain;border:1px solid #526044;background:#191b18;color:#f1efe8;font:16px/1.6 system-ui,sans-serif}
+#open-finals{appearance:none;align-self:center;margin-inline-start:auto;padding:0;border:0;background:none;color:#d0f547;font:inherit;cursor:pointer}
+#open-finals:hover{text-decoration:underline}
+#open-finals:focus-visible,.finals-dialog-controls :is(button,a):focus-visible{outline:2px solid #d0f547;outline-offset:3px}
+.finals-dialog-controls button{appearance:none;border:1px solid #526044;background:#252a1f;color:#d0f547;padding:7px 12px;font:700 14px/1.4 system-ui,sans-serif;cursor:pointer}
+.finals-dialog-controls button:hover{background:#343d28}
+@media(max-width:540px){#open-finals{margin-inline-start:0}}
+.finals-dialog{box-sizing:border-box;width:min(820px,calc(100% - 24px));max-height:calc(100dvh - 24px);padding:0;overflow:auto;overscroll-behavior:contain;border:1px solid #526044;background:#191b18;color:#f1efe8;font:16px/1.6 system-ui,sans-serif}
 .finals-dialog::backdrop{background:#080a08c9}
 .finals-dialog-controls{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 16px;background:#191b18;border-bottom:1px solid #526044;font-size:14px}
 .finals-dialog-controls form{margin:0}
 .finals-dialog .finals{margin:0}
 html:has(.finals-dialog[open]){overflow:hidden;scrollbar-gutter:stable}
+
+.finals-dialog .finals-hero-content{padding-block:12px 17px}
+.finals-dialog .finals-title{margin-top:12px}
+.finals-dialog .finals-title strong{font-size:clamp(28px,5vw,50px)}
+.finals-dialog .finals-title p{font-size:clamp(17px,3vw,29px)}
+.finals-dialog .finals-main-title{font-size:clamp(29px,4vw,42px)}
+.finals-dialog .finals-orbit{width:clamp(85px,16vw,140px);height:clamp(85px,16vw,140px)}
+.finals-dialog .finals-results{padding-block:18px 15px}
+.finals-dialog .finals-roster{margin-top:20px}
+#finals:focus{outline:none}

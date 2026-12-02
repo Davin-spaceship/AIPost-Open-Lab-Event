@@ -4,6 +4,9 @@
  const results = document.getElementById('finals');
  if (!dialog || !trigger || !results || typeof dialog.showModal !== 'function') return;
 
+ const enteredFromResults = location.hash === '#finals';
+ let jumpToResults = false;
+
  const copy = results.cloneNode(true);
  copy.removeAttribute('id');
  copy.querySelectorAll('[id]').forEach(element => element.removeAttribute('id'));
@@ -17,8 +20,10 @@
  trigger.addEventListener('click', open);
  document.getElementById('jump-to-finalists').addEventListener('click', event => {
   event.preventDefault();
+  jumpToResults = true;
   dialog.close();
-  if (location.hash !== '#finals') history.replaceState(null, '', '#finals');
+  history.replaceState(null, '', '#finals');
+  results.focus({preventScroll: true});
   results.scrollIntoView();
  });
  dialog.addEventListener('click', event => {
@@ -28,7 +33,16 @@
    event.clientY < bounds.top || event.clientY > bounds.bottom;
   if (outside) dialog.close();
  });
- if (location.hash === '#finals') {
+ dialog.addEventListener('close', () => {
+  if (jumpToResults) {
+   jumpToResults = false;
+   return;
+  }
+  trigger.focus({preventScroll: true});
+ });
+ if (enteredFromResults) {
+  history.replaceState(null, '', location.pathname + location.search);
+  window.scrollTo(0, 0);
   open();
  } else if (!location.hash) {
   try {
