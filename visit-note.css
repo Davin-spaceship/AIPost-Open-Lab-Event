@@ -2,62 +2,113 @@
   position: fixed;
   inset: 0;
   margin: auto;
-  width: min(360px, calc(100% - 32px));
-  max-height: calc(100% - 32px);
-  overflow: auto;
-  padding: 24px;
-  border: 1px solid #d9d5c3;
-  border-radius: 18px;
-  background: #f7f4e7;
-  color: #252d1b;
-  box-shadow: 0 20px 60px #1a201743;
-  font-size: 14px;
-  line-height: 1.55;
+  width: min(440px, calc(100% - 28px));
+  max-width: none;
+  max-height: none;
+  overflow: hidden;
+  padding: 0;
+  border: 1px solid #444b37;
+  border-radius: 14px;
+  background: #242a1d;
+  color: #f4f1e7;
+  box-shadow: 0 22px 86px #171b1390;
 }
-.visit-note::backdrop { background: #22281945; }
-.visit-note h2 { margin: 6px 0 10px; font-size: 25px; line-height: 1.2; }
-.visit-note p { margin: 10px 0; }
-.visit-note .visit-note-date {
+.visit-note::backdrop { background: #1418118c; }
+html:has(.visit-note[open]) { overflow: hidden; }
+.visit-note-shell {
+  display: flex;
+  flex-direction: column;
+  max-height: min(660px, calc(100dvh - 36px));
+}
+.visit-note-header {
+  position: relative;
+  flex: none;
+  padding: 22px 26px 20px;
+  border-bottom: 1px solid #49513b;
+  background: linear-gradient(125deg, #353f27, #252c1f 70%);
+}
+.visit-note-header p {
+  margin: 0 0 8px;
+  color: #ddf477;
+  font-size: 13px;
+  font-weight: 750;
+}
+.visit-note .visit-note-header h2 {
   margin: 0;
-  padding-right: 30px;
-  font-size: 12px;
-  font-weight: 700;
-  color: #4f5c37;
+  font-size: clamp(28px, 6vw, 38px);
+  line-height: 1.12;
+  letter-spacing: -.045em;
 }
 .visit-note-close {
   position: absolute;
-  top: 8px;
-  right: 8px;
-  width: 40px;
-  height: 40px;
-  border: 0;
+  top: 10px;
+  right: 10px;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border: 1px solid #687254;
   border-radius: 50%;
-  background: transparent;
+  background: #242a1d;
   color: inherit;
-  font-size: 26px;
+  font-size: 24px;
   line-height: 1;
 }
-.visit-note-close:hover { background: #e8e3d2; }
-.visit-note-links { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 14px; }
-.visit-note-links a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 40px;
+.visit-note-close:hover { background: #414a34; }
+.visit-note-body {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: #7a8560 #242a1d;
+  scrollbar-width: thin;
+  padding: 20px 26px 25px;
+  color: #e3dfd1;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.visit-note-body p { margin: 0 0 12px; }
+.visit-note-body strong { color: #fffdf5; font-weight: 750; }
+.visit-note-body a {
+  color: #ddf477;
   font-weight: 700;
   text-decoration: underline;
-  text-underline-offset: 4px;
+  text-underline-offset: 3px;
 }
-.visit-note-links a:first-child {
-  padding: 0 12px;
-  border-radius: 20px;
-  background: #d8ee9d;
-  text-decoration: none;
+.visit-note-booking {
+  margin: 16px 0 20px;
+  padding: 14px;
+  border: 1px solid #515d3e;
+  border-radius: 9px;
+  background: #303822;
 }
-.visit-note-finalists {
+.visit-note-booking a {
   display: inline-flex;
   align-items: center;
-  min-height: 32px;
-  text-decoration: underline;
-  text-underline-offset: 4px;
+  gap: 12px;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 6px;
+  background: #dcf477;
+  color: #22291b;
+  text-decoration: none;
 }
-.visit-note :focus-visible { outline: 2px solid #4f5c37; outline-offset: 3px; }
+.visit-note-booking a:hover { background: #ecffa1; }
+.visit-note-section { margin: 0 0 18px; padding: 0 0 12px; border-bottom: 1px solid #49513b; }
+.visit-note-section h3 { margin: 0 0 8px; color: #f4f1e7; font-size: 20px; line-height: 1.25; }
+.visit-note-section ul { margin: 0 0 14px; padding-left: 18px; }
+.visit-note-section li { margin-bottom: 5px; }
+.visit-note-section dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 12px; margin: 0 0 12px; }
+.visit-note-section dt { color: #ddf477; font-variant-numeric: tabular-nums; font-weight: 700; }
+.visit-note-section dd { margin: 0; }
+.visit-note-links { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.visit-note :focus-visible { outline: 2px solid #ddf477; outline-offset: 2px; }
+.visit-note-body:focus-visible { outline-offset: -3px; }
+@media (max-width: 380px) {
+  .visit-note-header, .visit-note-body { padding-inline: 18px; }
+}
+@media (max-height: 490px) {
+  .visit-note-header { padding-block: 12px; }
+  .visit-note-header br { display: none; }
+  .visit-note .visit-note-header h2 { font-size: 24px; }
+}
