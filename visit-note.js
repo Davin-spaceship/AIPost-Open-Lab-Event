@@ -12,6 +12,9 @@
   }
 
   const directLink = new URLSearchParams(location.search).get('guide') === '1';
+  const compactScreen = matchMedia('(max-width: 767px), (hover: none) and (pointer: coarse)').matches;
+  if (compactScreen && !directLink) return;
+
   const storageKey = 'openlab-2026-visit-note-v2';
   try {
     if (!directLink && sessionStorage.getItem(storageKey)) return;
