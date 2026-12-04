@@ -112,3 +112,21 @@ html:has(.visit-note[open]) { overflow: hidden; }
   .visit-note-header br { display: none; }
   .visit-note .visit-note-header h2 { font-size: 24px; }
 }
+
+.visit-note-open:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid #81953d;
+  border-radius: 6px;
+  background: transparent;
+  color: #ddf477;
+  font-size: 14px;
+  font-weight: 700;
+}
+.visit-note-open:hover { background: #353f27; }
+@media (max-width: 540px) {
+  .home-revamp .hero-actions:has(.visit-note-open:not([hidden])) { gap: 8px 14px; }
+}
